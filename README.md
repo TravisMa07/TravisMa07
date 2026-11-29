@@ -1,67 +1,130 @@
-# 👋 Hey, I'm Travis Ma!
+<p align="center">
+  <img src="assets/header.png" alt="Travis Ma — Project Arcade | Security Engineering" width="960" />
+</p>
 
-[![LinkedIn Badge](https://img.shields.io/badge/LinkedIn-Connect-blue?logo=linkedin)](https://www.linkedin.com/in/travis-maa/)
-[![GitHub Badge](https://img.shields.io/badge/GitHub-TravisMa07-lightgrey?logo=github)](https://github.com/TravisMa07)
+<p align="center">
+  <em>Building things and exploring whatever interests me.</em>
+</p>
+
+## About Me
+
+I'm a cybersecurity senior at Penn State with experience in security engineering, vulnerability management, and security operations. My technical interests range from detection engineering and incident response to DevOps and cloud security.
+
+I'm particularly interested in bridging security engineering and operations by building practical, scalable solutions that streamline security workflows, automate repetitive processes, and strengthen how organizations detect threats, respond to incidents, and manage security risks.
+
+This GitHub is a collection of my engineering projects, security research, threat hunts, and whatever else interests me.
+
+<p align="center">
+  <a href="https://www.linkedin.com/in/travis-maa/">LinkedIn</a> · <a href="https://www.credly.com/badges/d2470903-c74a-4257-800e-a5f904368b05/public_url">CySA+</a> · <a href="https://www.credly.com/badges/5c7ffe8a-557b-46c5-8ee3-e8531ce3a7ab">Security+</a> · <a href="https://www.credly.com/badges/8a8937f6-84e1-41ac-9ec6-d5f7baa0744c">Network+</a> · <a href="https://www.credly.com/badges/9e0ab135-dbe2-4639-9529-9cc203c32d37">AWS CCP</a>
+</p>
 
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=IBM+Plex+Mono&weight=500&size=30&duration=2000&pause=1000&color=F7F7F7&width=435&lines=About+Me%3A)](https://git.io/typing-svg)
+## Featured Projects
 
-> [!IMPORTANT]
-> I'm a cybersecurity student at Penn State specializing in security operations and vulnerability management, with additional experience in cloud security and defensive automation.  
->  
-> **Certifications:**  
-> [![CySA+ Badge](https://img.shields.io/badge/CompTIA%20CySA%2B-Certified-7c3aed?logo=comptia&logoColor=white)](https://www.credly.com/badges/d2470903-c74a-4257-800e-a5f904368b05/public_url)
-> [![Security+ Badge](https://img.shields.io/badge/CompTIA%20Security%2B-Certified-red?logo=comptia&logoColor=white)](https://www.credly.com/badges/5c7ffe8a-557b-46c5-8ee3-e8531ce3a7ab)
-> [![Network+ Badge](https://img.shields.io/badge/CompTIA%20Network%2B-Certified-orange?logo=comptia&logoColor=white)](https://www.credly.com/badges/8a8937f6-84e1-41ac-9ec6-d5f7baa0744c)
-> [![AWS CCP Badge](https://img.shields.io/badge/AWS%20Cloud%20Practitioner-Certified-blue?logo=amazonaws&logoColor=white)](https://www.credly.com/badges/9e0ab135-dbe2-4639-9529-9cc203c32d37)
->  
-> I build practical security solutions that address real-world challenges. My work spans vulnerability management, security operations, and cloud security, with the goal of bridging security engineering and operations through automation and analytics that improve security outcomes.
+<p><img src="assets/section-01.png" alt="Section 01: Featured Projects" width="960" /></p>
 
+<table>
+  <tr>
+    <td width="80" align="center" valign="middle"><a href="https://github.com/TravisMa07/DetectBridge"><img src="assets/detectbridge.png" width="56" alt="" /></a></td>
+    <td valign="middle"><strong><a href="https://github.com/TravisMa07/DetectBridge">DetectBridge — Detection Engineering Platform</a></strong><br />
+      A real-time, pre-SIEM detection engineering platform built with Kafka, Flink, and OpenSearch, combining telemetry normalization, Sigma rule evaluation, multi-stage attack correlation, and AI-assisted analysis to enable earlier threat detection, uncover complex attack chains, and reduce alert fatigue.
+    </td>
+  </tr>
+  <tr>
+    <td width="80" align="center" valign="middle"><a href="https://github.com/TravisMa07/ResponseForge"><img src="assets/responseforge.png" width="56" alt="" /></a></td>
+    <td valign="middle"><strong><a href="https://github.com/TravisMa07/ResponseForge">ResponseForge — Incident Response &amp; SOAR Platform</a></strong><br />
+      An evidence-driven incident response platform integrating Wazuh and Shuffle to transform endpoint alerts into automated investigations, contextualized evidence, and analyst-approved response actions. Bridges the gap between detection and remediation by reducing manual investigation, accelerating containment, and ensuring auditable response decisions.
+    </td>
+  </tr>
+  <tr>
+    <td width="80" align="center" valign="middle"><a href="https://github.com/TravisMa07/VulnProof"><img src="assets/vulnproof.png" width="56" alt="" /></a></td>
+    <td valign="middle"><strong><a href="https://github.com/TravisMa07/VulnProof">VulnProof — Vulnerability Validation</a></strong><br />
+      An application security platform combining static analysis, data-flow investigation, and isolated dynamic validation to turn scanner findings into reproducible evidence, helping analysts assess exploitability and prioritize actionable remediation.
+    </td>
+  </tr>
+  <tr>
+    <td width="80" align="center" valign="middle"><a href="https://github.com/TravisMa07/Container-Security-Lifecycle-Enforcement"><img src="assets/container.png" width="56" alt="" /></a></td>
+    <td valign="middle"><strong><a href="https://github.com/TravisMa07/Container-Security-Lifecycle-Enforcement">Container Security Lifecycle &amp; Enforcement</a></strong><br />
+      A Kubernetes security platform that correlates image vulnerabilities with workload lifecycles, verifies remediation, and applies signed admission policies to improve visibility into ephemeral workloads and prevent noncompliant deployments.
+    </td>
+  </tr>
+  <tr>
+    <td width="80" align="center" valign="middle"><a href="https://github.com/TravisMa07/VM-Analysis-Tool"><img src="assets/vm-analysis.png" width="56" alt="" /></a></td>
+    <td valign="middle"><strong><a href="https://github.com/TravisMa07/VM-Analysis-Tool">Vulnerability Analysis &amp; Prioritization Tool</a></strong><br />
+      A vulnerability management application that consolidates CVSS, EPSS, CISA KEV, and vendor remediation guidance into explainable priority queues, reducing manual intelligence research and enabling risk-based remediation decisions.
+    </td>
+  </tr>
+</table>
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=IBM+Plex+Mono&weight=500&size=30&duration=2000&pause=1000&color=F7F7F7&width=435&lines=Cybersecurity+Projects%3A)](https://git.io/typing-svg)
+## Security Operations
 
-### Threat Detection & Response
-- **[Automated Threat Detection & Response with Active Directory, SIEM, & SOAR](https://github.com/TravisMa07/ad-threat-detection-response)**  
-  _End-to-end detection and response pipeline integrating AD logs, SIEM correlation, SOAR automation, and Slack notifications._
-- **[MITRE ATT&CK Threat Detection Engineering Using Sigma Rules (Concept Stage)](https://github.com/TravisMa07/Threat-Detection-Engineering)**  
-  _Developing custom Sigma rules mapped to MITRE ATT&CK techniques to improve detection coverage._
-- **[Executable Static Malware Analyzer with EDR Integration](https://github.com/TravisMa07/Malware-Analyzer-EDR)**  
-  _Static analysis tool to inspect and analyze executables, integrated with EDR workflows._
+<p><img src="assets/section-02.png" alt="Section 02: Security Operations" width="960" /></p>
 
-### Threat Intelligence
+<table>
+  <tr>
+    <td width="80" align="center" valign="middle"><a href="https://github.com/TravisMa07/signal-desk-cti-platform"><img src="assets/signal-desk.png" width="56" alt="" /></a></td>
+    <td valign="middle"><strong><a href="https://github.com/TravisMa07/signal-desk-cti-platform">Signal Desk — Cyber Threat Intelligence</a></strong><br />
+      An asset-aware cyber threat intelligence platform that aggregates security feeds, correlates vulnerabilities with technology inventories, and automates monitoring and notifications to reduce intelligence noise and surface relevant threats.
+    </td>
+  </tr>
+  <tr>
+    <td width="80" align="center" valign="middle"><a href="https://github.com/TravisMa07/ad-threat-detection-response"><img src="assets/ad-response.png" width="56" alt="" /></a></td>
+    <td valign="middle"><strong><a href="https://github.com/TravisMa07/ad-threat-detection-response">Automated Threat Detection &amp; Response</a></strong><br />
+      An automated detection and response pipeline integrating Active Directory, Splunk, Shuffle, and Slack to identify unauthorized access and orchestrate containment workflows, reducing manual intervention and accelerating incident response in a controlled lab.
+    </td>
+  </tr>
+  <tr>
+    <td width="80" align="center" valign="middle"><a href="https://github.com/TravisMa07/Malware-Analyzer-EDR"><img src="assets/malware.png" width="56" alt="" /></a></td>
+    <td valign="middle"><strong><a href="https://github.com/TravisMa07/Malware-Analyzer-EDR">Static Malware Analyzer &amp; EDR</a></strong><br />
+      A Python malware analysis tool integrating PE inspection, YARA, IOC extraction, VirusTotal, and LimaCharlie to automate executable triage and demonstrate risk-based endpoint containment, reducing repetitive investigation tasks.
+    </td>
+  </tr>
+  <tr>
+    <td width="80" align="center" valign="middle"><a href="https://github.com/TravisMa07/compliance-and-remediation"><img src="assets/compliance.png" width="56" alt="" /></a></td>
+    <td valign="middle"><strong><a href="https://github.com/TravisMa07/compliance-and-remediation">Compliance &amp; Remediation Scripts</a></strong><br />
+      A collection of PowerShell, Bash, and Python scripts that automate vulnerability remediation, system hardening, and compliance enforcement, reducing repetitive manual configuration tasks and enabling consistent security controls.
+    </td>
+  </tr>
+</table>
 
-- **[Signal Desk CTI Platform (In Progress)](https://github.com/TravisMa07/signal-desk-cti-platform)**  
-  _A personalized threat intelligence platform that aggregates cybersecurity news and CVE feeds, matches findings to technology inventories, and supports AI-assisted triage with manual or scheduled refreshes and Slack/Discord alerts._
+## Cloud Security & Automation
 
-### Threat Hunting
-- **[Threat Hunting Reports](https://github.com/TravisMa07/Threat-Hunting-Reports)**  
-  _A collection of documented threat hunting scenarios and simulated adversary activities that I've documented, mapped to MITRE ATT&CK and supported by evidence, detections, timelines, and analysis notes. Designed for training, research, and improving detection coverage._
+<p><img src="assets/section-03.png" alt="Section 03: Cloud Security &amp; Automation" width="960" /></p>
 
-### Vulnerability Management
-- **[Vulnerability Management Analysis and Prioritization Tool](https://github.com/TravisMa07/VM-Analysis-Tool)**  
-  _Open-source vulnerability management analysis and prioritization tooling for reviewing CVE, CVSS, EPSS, and KEV data in one aggregated place for faster triage._
-- **[Vulnerability Management Engine (In Progress)](https://github.com/TravisMa07/Vulnerability-Management-Engine)**  
-  _A risk-based vulnerability management platform that normalizes findings, enriches CVEs with KEV/EPSS threat intelligence, and enforces SLA decisions through a policy-driven escalation engine—featuring explainable scoring and an AI-assisted triage layer._
-- **[Container Vulnerability Management Pipeline for Kubernetes (Concept Stage)](https://github.com/TravisMa07/container-vm-kubernetes)**  
-  _Container vulnerability management pipeline for Kubernetes, integrating image scanning, policy enforcement, and runtime detection. Prevents insecure workloads from reaching the cluster through automated CI gates and declarative GitOps deployment controls._
-- **[Programmatic Compliance and Vulnerability Remediations (PowerShell, BASH, Python)](https://github.com/TravisMa07/compliance-and-remediation)**  
-  _A list of programmatic scripts for remediations of vulnerabilities or enforcing compliance policies. Public repo of scripts I have created._
-- **[Vulnerability Management Program Implementation](https://github.com/TravisMa07/vulnerability-management-program)**  
-  _Complete end-to-end vulnerability management lifecycle with further possible continuation._
+<table>
+  <tr>
+    <td width="80" align="center" valign="middle"><a href="https://github.com/TravisMa07/Cloud-Security-Posture-Automation"><img src="assets/cloud.png" width="56" alt="" /></a></td>
+    <td valign="middle"><strong><a href="https://github.com/TravisMa07/Cloud-Security-Posture-Automation">Cloud Security Posture Automation</a></strong><br />
+      An Azure security automation framework built with Python and Terraform that identifies misconfigurations, automates remediation, and assesses CIS and NIST CSF baselines to streamline compliance checks and improve configuration consistency.
+    </td>
+  </tr>
+</table>
 
-### Cloud & Infrastructure
-- **[AI-Powered Kubernetes Log Intelligence Platform (In Progress)](https://github.com/TravisMa07/AI-Powered-Kubernetes-Log-Intelligence-Platform)**  
-  _AI-powered log intelligence system that filters noise, groups related events, detects anomalies, reconstructs timelines, and generates root-cause insights using containerized microservices on Kubernetes._
+## Threat Hunting
 
-- **[Cloud Portfolio](https://github.com/TravisMa07/Cloud-Portfolio)**  
-  _End-to-end AWS Cloud Portfolio implementation featuring S3 static hosting, CloudFront CDN, Route 53 DNS, ACM HTTPS, Lambda + DynamoDB visitor counter, API Gateway, full IaC with SAM/CloudFormation, and CI/CD with GitHub Actions._
-- **[Cloud Resilience & Incident Auto-Healing Framework (Concept Stage)]()**  
-_Event-driven AWS resiliency framework that detects, remediates, and analyzes cloud infrastructure failures using CloudWatch, EventBridge, Lambda, Systems Manager, Auto Scaling Groups, and Fault Injection Simulator (FIS)._
-- **[Cloud Security Posture Automation](https://github.com/TravisMa07/Cloud-Security-Posture-Automation)**  
-  _Automated pipeline to assess and remediate cloud misconfigurations to improve security compliance and enforce baselines._
+<p><img src="assets/section-04.png" alt="Section 04: Threat Hunting" width="960" /></p>
 
-### Governance, Risk, and Compliance
-- **[Phishing Simulation & Awareness Automation (Concept Stage)](https://github.com/TravisMa07/Phishing-Simulation-Awareness-Automation)**  
-  _Automated phishing campaigns and analytics dashboard to measure employee awareness and response._
-- **[Risk Management Project (Concept Stage)]()**  
-  _Python-based risk questionnaire system using pandas for data analysis, with Power BI dashboards for visualization._
+[Browse the full threat hunting report collection](https://github.com/TravisMa07/Threat-Hunting-Reports)
+
+<table>
+  <tr>
+    <td width="80" align="center" valign="middle"><a href="https://github.com/TravisMa07/Threat-Hunting-Reports/blob/main/hunts/Threat%20Hunt%20Report%20%E2%80%93%20Port%20of%20Entry/Threat%20Hunt%20Report%20%E2%80%93%20Port%20of%20Entry.md"><img src="assets/port.png" width="56" alt="" /></a></td>
+    <td valign="middle"><strong><a href="https://github.com/TravisMa07/Threat-Hunting-Reports/blob/main/hunts/Threat%20Hunt%20Report%20%E2%80%93%20Port%20of%20Entry/Threat%20Hunt%20Report%20%E2%80%93%20Port%20of%20Entry.md">Port of Entry</a></strong><br />
+      A multi-stage intrusion investigation reconstructing credential compromise, persistence, command-and-control, exfiltration, and attempted lateral movement to identify detection gaps and recommend targeted security improvements.
+    </td>
+  </tr>
+  <tr>
+    <td width="80" align="center" valign="middle"><a href="https://github.com/TravisMa07/Threat-Hunting-Reports/blob/main/hunts/Threat%20Hunt%20Report%20-%20The%20Helpdesk%20Deception/Threat%20Hunt%20Report%20-%20The%20Helpdesk%20Deception.md"><img src="assets/helpdesk.png" width="56" alt="" /></a></td>
+    <td valign="middle"><strong><a href="https://github.com/TravisMa07/Threat-Hunting-Reports/blob/main/hunts/Threat%20Hunt%20Report%20-%20The%20Helpdesk%20Deception/Threat%20Hunt%20Report%20-%20The%20Helpdesk%20Deception.md">The Helpdesk Deception</a></strong><br />
+      A behavioral threat hunt correlating endpoint evidence to uncover reconnaissance, data staging, simulated exfiltration, and persistence disguised as IT support, demonstrating how cross-source analysis exposes deceptive activity.
+    </td>
+  </tr>
+  <tr>
+    <td width="80" align="center" valign="middle"><a href="https://github.com/TravisMa07/Threat-Hunting-Reports/blob/main/hunts/Threat%20Hunt%20Report%20-%20Unauthorized%20TOR%20Usage%20%28Simplified%20Report%29/Threat%20Hunt%20Report%20%E2%80%93%20Unauthorized%20TOR%20Usage.md"><img src="assets/tor.png" width="56" alt="" /></a></td>
+    <td valign="middle"><strong><a href="https://github.com/TravisMa07/Threat-Hunting-Reports/blob/main/hunts/Threat%20Hunt%20Report%20-%20Unauthorized%20TOR%20Usage%20%28Simplified%20Report%29/Threat%20Hunt%20Report%20%E2%80%93%20Unauthorized%20TOR%20Usage.md">Unauthorized TOR Usage</a></strong><br />
+      A hypothesis-driven threat hunt using Microsoft Defender for Endpoint and KQL to identify unauthorized TOR installation, execution, and network activity, validating detection coverage for security policy violations.
+    </td>
+  </tr>
+</table>
+
+<p align="center"><img src="assets/footer.png" alt="Thanks for exploring" width="960" /></p>
