@@ -2,10 +2,6 @@
   <img src="assets/header.png" alt="Travis Ma — Project Arcade | Security Engineering" width="960" />
 </p>
 
-<p align="center">
-  <em>Building things and exploring whatever interests me.</em>
-</p>
-
 ## About Me
 
 I'm a cybersecurity senior at Penn State with experience in security engineering, vulnerability management, and security operations. My technical interests range from detection engineering and incident response to DevOps and cloud security.
